@@ -1,0 +1,300 @@
+area,code,region,release_status,disadvantaged_n,comparison_n,disadvantaged_avg,comparison_avg,gap,status
+Waverley,E07000216,South East,Final,142,972,30.0,58.8,28.8,Included
+Warwick,E07000222,West Midlands,Final,283,1165,29.6,56.5,26.9,Included
+St Albans,E07000240,East of England,Final,237,1720,36.1,61.1,25.0,Included
+Cambridge,E07000008,East of England,Final,310,697,36.7,61.6,24.9,Included
+Mole Valley,E07000210,South East,Final,102,679,32.8,56.5,23.7,Included
+Tunbridge Wells,E07000116,South East,Final,233,1158,34.4,57.8,23.4,Included
+South Cambridgeshire,E07000012,East of England,Final,324,1579,34.1,57.2,23.1,Included
+Elmbridge,E07000207,South East,Final,142,1021,35.6,58.6,23.0,Included
+Three Rivers,E07000102,East of England,Final,185,915,33.1,56.0,22.9,Included
+Richmond upon Thames,E09000027,Outer London,Final,273,1477,39.9,62.6,22.7,Included
+Trafford,E08000009,North West,Final,631,2499,38.0,60.3,22.3,Included
+West Berkshire,E06000037,South East,Final,314,1417,30.1,52.4,22.3,Included
+Reigate and Banstead,E07000211,South East,Final,298,1348,31.7,53.9,22.2,Included
+Wokingham,E06000041,South East,Final,246,2021,35.8,58.0,22.2,Included
+Runnymede,E07000212,South East,Final,126,657,30.0,51.9,21.9,Included
+East Hertfordshire,E07000242,East of England,Final,214,1448,33.8,55.6,21.8,Included
+Guildford,E07000209,South East,Final,171,1090,33.9,55.6,21.7,Included
+Exeter,E07000041,South West,Final,242,868,30.4,52.0,21.6,Included
+Buckinghamshire,E06000060,South East,Final,1031,5335,33.2,54.7,21.5,Included
+Epsom and Ewell,E07000208,South East,Final,88,811,36.8,58.3,21.5,Included
+South Oxfordshire,E07000179,South East,Final,235,1173,32.5,54.0,21.5,Included
+Cheltenham,E07000078,South West,Final,215,938,34.3,55.7,21.4,Included
+Solihull,E08000029,West Midlands,Final,651,1916,33.4,54.8,21.4,Included
+Hertsmere,E07000098,East of England,Final,234,1025,33.2,54.5,21.3,Included
+Winchester,E07000094,South East,Final,216,1052,34.6,55.8,21.2,Included
+Sevenoaks,E07000111,South East,Final,213,942,33.7,54.7,21.0,Included
+Tandridge,E07000215,South East,Final,144,665,27.5,48.4,20.9,Included
+Charnwood,E07000130,East Midlands,Final,372,1428,30.5,51.1,20.6,Included
+Dacorum,E07000096,East of England,Final,378,1464,30.4,51.0,20.6,Included
+Colchester,E07000071,East of England,Final,472,1717,32.3,52.8,20.5,Included
+Bromley,E09000006,Outer London,Final,662,2878,35.4,55.7,20.3,Included
+Hart,E07000089,South East,Final,132,914,32.9,53.2,20.3,Included
+North Hertfordshire,E07000099,East of England,Final,256,1257,32.5,52.8,20.3,Included
+Bath and North East Somerset,E06000022,South West,Final,390,1370,31.7,51.9,20.2,Included
+Chichester,E07000225,South East,Final,197,872,27.9,48.1,20.2,Included
+Fareham,E07000087,South East,Final,198,935,31.4,51.6,20.2,Included
+Windsor and Maidenhead,E06000040,South East,Final,229,1370,34.3,54.5,20.2,Included
+Spelthorne,E07000213,South East,Final,215,937,31.8,51.9,20.1,Included
+Woking,E07000217,South East,Final,213,884,33.8,53.9,20.1,Included
+North Somerset,E06000024,South West,Final,422,1982,30.5,50.5,20.0,Included
+Oadby and Wigston,E07000135,East Midlands,Final,130,551,32.0,51.9,19.9,Included
+Surrey Heath,E07000214,South East,Final,135,916,32.3,52.2,19.9,Included
+Sutton,E09000029,Outer London,Final,555,2171,40.0,59.9,19.9,Included
+Eastleigh,E07000086,South East,Final,352,1267,31.5,51.3,19.8,Included
+Vale of White Horse,E07000180,South East,Final,216,1140,27.5,47.3,19.8,Included
+Cheshire West and Chester,E06000050,North West,Final,905,2766,30.6,50.3,19.7,Included
+Dartford,E07000107,South East,Final,346,1285,35.7,55.4,19.7,Included
+Canterbury,E07000106,South East,Final,430,1172,30.1,49.7,19.6,Included
+Brighton and Hove,E06000043,South East,Final,624,1704,32.1,51.6,19.5,Included
+Bromsgrove,E07000234,West Midlands,Final,165,859,32.2,51.7,19.5,Included
+Teignbridge,E07000045,South West,Final,260,1003,28.8,48.3,19.5,Included
+Gateshead,E08000037,North East,Final,656,1380,32.8,52.1,19.3,Included
+Newcastle upon Tyne,E08000021,North East,Final,1348,1604,33.7,53.0,19.3,Included
+New Forest,E07000091,South East,Final,369,1291,30.5,49.7,19.2,Included
+Rushcliffe,E07000176,East Midlands,Final,187,1211,39.5,58.7,19.2,Included
+Southend-on-Sea,E06000033,East of England,Final,542,1631,32.7,51.9,19.2,Included
+Stratford-on-Avon,E07000221,West Midlands,Final,246,1058,34.6,53.8,19.2,Included
+Reading,E06000038,South East,Final,451,1453,31.8,50.9,19.1,Included
+Dover,E07000108,South East,Final,428,873,29.1,48.1,19.0,Included
+Sheffield,E08000019,Yorkshire and The Humber,Final,2254,4004,31.2,50.2,19.0,Included
+Swale,E07000113,South East,Final,486,1289,27.2,46.2,19.0,Included
+Test Valley,E07000093,South East,Final,274,1060,30.9,49.9,19.0,Included
+Bexley,E09000004,Outer London,Final,693,2368,34.5,53.4,18.9,Included
+Chelmsford,E07000070,East of England,Final,339,1745,35.5,54.4,18.9,Included
+Worcester,E07000237,West Midlands,Final,253,807,30.9,49.8,18.9,Included
+Fylde,E07000119,North West,Final,157,516,31.4,50.2,18.8,Included
+Ribble Valley,E07000124,North West,Final,95,602,33.7,52.5,18.8,Included
+Scarborough,E07000168,Yorkshire and The Humber,Final,290,782,26.9,45.7,18.8,Included
+Ashford,E07000105,South East,Final,451,1225,31.4,50.1,18.7,Included
+Cheshire East,E06000049,North West,Final,803,3382,32.0,50.7,18.7,Included
+North Yorkshire,E06000065,Yorkshire and The Humber,Final,1145,4829,30.7,49.4,18.7,Included
+South Hams,E07000044,South West,Final,132,712,35.2,53.9,18.7,Included
+Stafford,E07000197,West Midlands,Final,290,1116,30.9,49.6,18.7,Included
+Wealden,E07000065,South East,Final,273,1214,30.7,49.4,18.7,Included
+Mid Sussex,E07000228,South East,Final,205,1368,33.2,51.8,18.6,Included
+Oxford,E07000178,South East,Final,409,909,32.7,51.3,18.6,Included
+West Somerset,E07000191,South West,Final,58,220,26.2,44.8,18.6,Included
+Brentwood,E07000068,East of England,Final,122,665,34.4,52.9,18.5,Included
+Cherwell,E07000177,South East,Final,328,1373,29.3,47.8,18.5,Included
+Horsham,E07000227,South East,Final,182,1332,33.4,51.9,18.5,Included
+Kingston upon Thames,E09000021,Outer London,Final,328,1507,41.7,60.2,18.5,Included
+Lewes,E07000063,South East,Final,205,791,30.7,49.2,18.5,Included
+South Ribble,E07000126,North West,Final,254,1049,32.3,50.8,18.5,Included
+Lancaster,E07000121,North West,Final,339,998,31.2,49.6,18.4,Included
+North Warwickshire,E07000218,West Midlands,Final,150,489,27.5,45.9,18.4,Included
+Tewkesbury,E07000083,South West,Final,214,871,34.7,53.1,18.4,Included
+Worthing,E07000229,South East,Final,208,932,33.2,51.6,18.4,Included
+"Bristol, City of",E06000023,South West,Final,1400,2874,33.6,51.9,18.3,Included
+East Hampshire,E07000085,South East,Final,192,977,34.3,52.6,18.3,Included
+Wirral,E08000015,North West,Final,1250,2508,32.0,50.2,18.2,Included
+Chorley,E07000118,North West,Final,274,1037,33.9,51.9,18.0,Included
+Cotswold,E07000079,South West,Final,147,652,35.1,53.1,18.0,Included
+Mid Devon,E07000042,South West,Final,165,699,30.7,48.7,18.0,Included
+Epping Forest,E07000072,East of England,Final,266,1131,32.1,50.0,17.9,Included
+Maidstone,E07000110,South East,Final,439,1651,32.9,50.8,17.9,Included
+Northumberland,E06000057,North East,Final,865,2311,30.9,48.8,17.9,Included
+Gloucester,E07000081,South West,Final,382,1184,32.6,50.4,17.8,Included
+Leeds,E08000035,Yorkshire and The Humber,Final,2978,6432,34.1,51.9,17.8,Included
+Southampton,E06000045,South East,Final,1023,1671,30.9,48.7,17.8,Included
+Torbay,E06000027,South West,Final,373,1028,30.9,48.7,17.8,Included
+Darlington,E06000005,North East,Final,353,883,31.4,49.1,17.7,Included
+Malvern Hills,E07000235,West Midlands,Final,159,602,33.4,51.1,17.7,Included
+Melton,E07000133,East Midlands,Final,106,466,32.9,50.6,17.7,Included
+Rugby,E07000220,West Midlands,Final,354,1016,34.7,52.3,17.6,Included
+Tonbridge and Malling,E07000115,South East,Final,276,1263,35.6,53.2,17.6,Included
+Wyre Forest,E07000239,West Midlands,Final,240,715,28.3,45.9,17.6,Included
+Bracknell Forest,E06000036,South East,Final,238,1203,32.6,50.1,17.5,Included
+Halton,E06000006,North West,Final,600,869,32.3,49.8,17.5,Included
+St. Helens,E08000013,North West,Final,631,1371,29.8,47.3,17.5,Included
+Stockport,E08000007,North West,Final,761,2474,34.9,52.4,17.5,Included
+York,E06000014,Yorkshire and The Humber,Final,337,1506,36.4,53.9,17.5,Included
+"Bournemouth, Christchurch and Poole",E06000058,South West,Final,841,3051,35.9,53.3,17.4,Included
+Rossendale,E07000125,North West,Final,205,621,29.6,47.0,17.4,Included
+Braintree,E07000067,East of England,Final,358,1329,29.4,46.7,17.3,Included
+North Tyneside,E08000022,North East,Final,581,1587,33.7,51.0,17.3,Included
+Preston,E07000123,North West,Final,516,1305,35.6,52.9,17.3,Included
+Warrington,E06000007,North West,Final,545,2008,35.6,52.9,17.3,Included
+Basingstoke and Deane,E07000084,South East,Final,377,1551,30.9,48.1,17.2,Included
+Central Bedfordshire,E06000056,East of England,Final,607,2800,30.1,47.3,17.2,Included
+Welwyn Hatfield,E07000241,East of England,Final,284,975,33.0,50.2,17.2,Included
+Adur,E07000223,South East,Final,145,539,33.6,50.7,17.1,Included
+Basildon,E07000066,East of England,Final,615,1725,30.4,47.5,17.1,Included
+East Cambridgeshire,E07000009,East of England,Final,197,817,34.3,51.4,17.1,Included
+Fenland / East Cambridgeshire,E07000010 / E07000009,East of England,Final,550,1554,30.2,47.3,17.1,Included
+Huntingdonshire,E07000011,East of England,Final,431,1492,32.5,49.6,17.1,Included
+Barnsley,E08000016,Yorkshire and The Humber,Final,870,1859,32.6,49.6,17.0,Included
+Dorset,E06000059,South West,Final,865,2713,31.3,48.3,17.0,Included
+Eastbourne,E07000061,South East,Final,305,765,30.9,47.9,17.0,Included
+Havant,E07000090,South East,Final,412,922,28.1,45.1,17.0,Included
+North Devon,E07000043,South West,Final,252,772,33.1,50.1,17.0,Included
+Sefton,E08000014,North West,Final,843,2061,31.3,48.3,17.0,Included
+Gosport,E07000088,South East,Final,270,643,25.5,42.4,16.9,Included
+Hinckley and Bosworth,E07000132,East Midlands,Final,218,976,32.6,49.5,16.9,Included
+Wiltshire,E06000054,South West,Final,1005,4252,32.1,49.0,16.9,Included
+Babergh,E07000200,East of England,Final,174,672,31.0,47.8,16.8,Included
+Crawley,E07000226,South East,Final,350,1117,30.0,46.8,16.8,Included
+Liverpool,E08000012,North West,Final,2148,2820,32.0,48.8,16.8,Included
+Nuneaton and Bedworth,E07000219,West Midlands,Final,441,1042,31.8,48.6,16.8,Included
+Stevenage,E07000243,East of England,Final,253,793,32.9,49.7,16.8,Included
+East Suffolk,E07000244,East of England,Final,654,1795,29.8,46.5,16.7,Included
+Rotherham,E08000018,Yorkshire and The Humber,Final,1017,2208,30.4,47.1,16.7,Included
+Derbyshire Dales,E07000035,East Midlands,Final,149,533,34.7,51.3,16.6,Included
+Folkestone and Hythe,E07000112,South East,Final,345,788,31.5,48.1,16.6,Included
+Newark and Sherwood,E07000175,East Midlands,Final,336,1019,32.5,49.0,16.5,Included
+North West Leicestershire,E07000134,East Midlands,Final,260,921,30.5,47.0,16.5,Included
+Rother,E07000064,South East,Final,229,571,31.8,48.3,16.5,Included
+South Gloucestershire,E06000025,South West,Final,551,2699,32.6,49.1,16.5,Included
+West Lindsey,E07000142,East Midlands,Final,262,730,33.1,49.6,16.5,Included
+Wyre,E07000128,North West,Final,304,777,32.6,49.1,16.5,Included
+Mansfield,E07000174,East Midlands,Final,378,889,30.5,46.9,16.4,Included
+Swindon,E06000030,South West,Final,622,2269,33.0,49.4,16.4,Included
+Wandsworth,E09000032,Inner London,Final,753,1311,42.3,58.7,16.4,Included
+West Oxfordshire,E07000181,South East,Final,171,1021,34.4,50.8,16.4,Included
+Somerset,E06000066,South West,Final,1187,4409,30.9,47.2,16.3,Included
+Wakefield,E08000036,Yorkshire and The Humber,Final,1105,2778,33.1,49.4,16.3,Included
+Watford,E07000103,East of England,Final,240,1031,38.5,54.8,16.3,Included
+Mid Suffolk,E07000203,East of England,Final,186,847,32.6,48.8,16.2,Included
+Milton Keynes,E06000042,South East,Final,1061,2996,33.3,49.5,16.2,Included
+Blaby,E07000129,East Midlands,Final,174,990,32.1,48.2,16.1,Included
+Cornwall,E06000052,South West,Final,1277,4334,33.1,49.2,16.1,Included
+Harrow,E09000015,Outer London,Final,700,2154,41.6,57.7,16.1,Included
+High Peak,E07000037,East Midlands,Final,242,715,30.9,47.0,16.1,Included
+South Derbyshire,E07000039,East Midlands,Final,289,917,32.9,49.0,16.1,Included
+West Lancashire,E07000127,North West,Final,304,909,32.9,49.0,16.1,Included
+Derby,E06000015,East Midlands,Final,1226,2167,32.3,48.3,16.0,Included
+Portsmouth,E06000044,South East,Final,846,1366,29.6,45.6,16.0,Included
+South Holland,E07000140,East Midlands,Final,280,736,31.4,47.4,16.0,Included
+West Devon,E07000047,South West,Final,90,361,31.7,47.7,16.0,Included
+Broxtowe,E07000172,East Midlands,Final,240,884,36.3,52.2,15.9,Included
+Havering,E09000016,Outer London,Final,726,2411,36.0,51.9,15.9,Included
+Medway,E06000035,South East,Final,921,2649,33.3,49.1,15.8,Included
+North East Derbyshire,E07000038,East Midlands,Final,257,727,32.9,48.7,15.8,Included
+Redcar and Cleveland,E06000003,North East,Final,466,946,33.3,49.1,15.8,Included
+Sunderland,E08000024,North East,Final,1057,1959,33.2,49.0,15.8,Included
+Bury,E08000002,North West,Final,618,1674,33.1,48.8,15.7,Included
+Harlow,E07000073,East of England,Final,329,900,29.0,44.7,15.7,Included
+Hastings,E07000062,South East,Final,303,578,29.3,45.0,15.7,Included
+Thanet,E07000114,South East,Final,580,998,31.4,47.1,15.7,Included
+Ashfield,E07000170,East Midlands,Final,435,1007,30.2,45.8,15.6,Included
+Castle Point,E07000069,East of England,Final,187,763,28.1,43.7,15.6,Included
+Erewash,E07000036,East Midlands,Final,339,845,33.4,49.0,15.6,Included
+Maldon,E07000074,East of England,Final,128,515,31.2,46.8,15.6,Included
+Wychavon,E07000238,West Midlands,Final,228,982,32.2,47.8,15.6,Included
+King's Lynn and West Norfolk,E07000146,East of England,Final,317,1098,31.0,46.5,15.5,Included
+East Riding of Yorkshire,E06000011,Yorkshire and The Humber,Final,761,2582,33.2,48.6,15.4,Included
+Lichfield,E07000194,West Midlands,Final,225,823,36.3,51.7,15.4,Included
+Redditch,E07000236,West Midlands,Final,254,707,29.2,44.6,15.4,Included
+Tendring,E07000076,East of England,Final,483,1025,27.3,42.7,15.4,Included
+West Northamptonshire,E06000062,East Midlands,Final,1039,3967,33.1,48.5,15.4,Included
+Arun,E07000224,South East,Final,307,1252,30.6,45.9,15.3,Included
+East Devon,E07000040,South West,Final,300,1125,35.0,50.3,15.3,Included
+Stroud,E07000082,South West,Final,179,1117,36.2,51.5,15.3,Included
+Camden,E09000007,Inner London,Final,799,588,42.1,57.3,15.2,Included
+Gravesham,E07000109,South East,Final,381,1028,34.7,49.9,15.2,Included
+Rochford,E07000075,East of England,Final,165,882,35.1,50.3,15.2,Included
+South Staffordshire,E07000196,West Midlands,Final,189,833,33.3,48.5,15.2,Included
+West Suffolk,E07000245,East of England,Final,352,1323,32.1,47.3,15.2,Included
+Amber Valley,E07000032,East Midlands,Final,349,960,35.1,50.2,15.1,Included
+Barnet,E09000003,Outer London,Final,1101,3088,44.7,59.8,15.1,Included
+Breckland,E07000143,East of England,Final,320,1029,31.8,46.9,15.1,Included
+Fenland,E07000010,East of England,Final,353,737,27.8,42.8,15.0,Included
+Gedling,E07000173,East Midlands,Final,260,1022,37.7,52.7,15.0,Included
+Kirklees,E08000034,Yorkshire and The Humber,Final,1670,3792,35.8,50.7,14.9,Included
+Plymouth,E06000026,South West,Final,797,1952,34.2,49.1,14.9,Included
+Staffordshire Moorlands,E07000198,West Midlands,Final,168,822,33.2,48.1,14.9,Included
+Dudley,E08000027,West Midlands,Final,1090,2607,33.4,48.2,14.8,Included
+South Kesteven,E07000141,East Midlands,Final,388,1139,37.4,52.2,14.8,Included
+South Norfolk,E07000149,East of England,Final,242,1248,38.3,53.1,14.8,Included
+Telford and Wrekin,E06000020,West Midlands,Final,734,1658,31.8,46.6,14.8,Included
+Bradford,E08000032,Yorkshire and The Humber,Final,2745,5250,32.1,46.8,14.7,Included
+Broadland,E07000144,East of England,Final,229,1114,34.9,49.6,14.7,Included
+East Staffordshire,E07000193,West Midlands,Final,328,1161,32.8,47.5,14.7,Included
+Hillingdon,E09000017,Outer London,Final,1002,2827,39.3,54.0,14.7,Included
+Newcastle-under-Lyme,E07000195,West Midlands,Final,311,958,31.2,45.9,14.7,Included
+North Northamptonshire,E06000061,East Midlands,Final,986,3369,31.9,46.6,14.7,Included
+Rutland,E06000017,East Midlands,Final,58,291,37.8,52.5,14.7,Included
+South Tyneside,E08000023,North East,Final,611,1045,33.1,47.8,14.7,Included
+Croydon,E09000008,Outer London,Final,1743,2851,38.0,52.6,14.6,Included
+Cumberland,E06000063,North West,Final,693,2221,31.7,46.3,14.6,Included
+"Herefordshire, County of",E06000019,West Midlands,Final,348,1380,32.9,47.5,14.6,Included
+Isle of Wight,E06000046,South East,Final,280,884,30.4,45.0,14.6,Included
+Merton,E09000024,Outer London,Final,639,1410,43.6,58.2,14.6,Included
+Walsall,E08000030,West Midlands,Final,1513,2228,33.6,48.2,14.6,Included
+Great Yarmouth,E07000145,East of England,Final,394,615,33.7,48.2,14.5,Included
+Uttlesford,E07000077,East of England,Final,146,863,38.2,52.7,14.5,Included
+Coventry,E08000026,West Midlands,Final,1365,2928,34.7,49.1,14.4,Included
+Doncaster,E08000017,Yorkshire and The Humber,Final,1067,2473,34.6,49.0,14.4,Included
+Islington,E09000019,Inner London,Final,878,726,40.5,54.9,14.4,Included
+Blackburn with Darwen,E06000008,North West,Final,683,1593,35.6,49.9,14.3,Included
+Calderdale,E08000033,Yorkshire and The Humber,Final,718,1754,37.5,51.8,14.3,Included
+Harborough,E07000131,East Midlands,Final,160,917,38.0,52.3,14.3,Included
+Lewisham,E09000023,Inner London,Final,1074,1956,40.0,54.3,14.3,Included
+Middlesbrough,E06000002,North East,Final,763,981,33.9,48.1,14.2,Included
+Stockton-on-Tees,E06000004,North East,Final,743,1567,35.4,49.6,14.2,Included
+Chesterfield,E07000034,East Midlands,Final,320,752,36.0,50.1,14.1,Included
+Ipswich,E07000202,East of England,Final,506,1133,31.3,45.4,14.1,Included
+Norwich,E07000148,East of England,Final,463,862,34.5,48.6,14.1,Included
+Bassetlaw,E07000171,East Midlands,Final,309,954,34.8,48.8,14.0,Included
+Blackpool,E06000009,North West,Final,660,814,30.7,44.7,14.0,Included
+East Lindsey,E07000137,East Midlands,Final,455,860,32.9,46.9,14.0,Included
+Leicester,E06000016,East Midlands,Final,1542,3237,35.7,49.7,14.0,Included
+Nottingham,E06000018,East Midlands,Final,1500,2132,35.4,49.2,13.8,Included
+Tamworth,E07000199,West Midlands,Final,225,641,31.1,44.9,13.8,Included
+Knowsley,E08000011,North West,Final,761,1077,30.1,43.8,13.7,Included
+North Lincolnshire,E06000013,Yorkshire and The Humber,Final,602,1371,34.7,48.4,13.7,Included
+Haringey,E09000014,Inner London,Final,936,1662,40.6,54.2,13.6,Included
+Shropshire,E06000051,West Midlands,Final,616,2306,32.2,45.8,13.6,Included
+Westmorland and Furness,E06000064,North West,Final,383,1818,33.8,47.3,13.5,Included
+Wigan,E08000010,North West,Final,1071,2802,33.8,47.3,13.5,Included
+Broxbourne,E07000095,East of England,Final,273,888,36.1,49.5,13.4,Included
+Enfield,E09000010,Outer London,Final,1492,2966,38.0,51.3,13.3,Included
+Forest of Dean,E07000080,South West,Final,165,614,36.2,49.5,13.3,Included
+Slough,E06000039,South East,Final,579,1846,39.3,52.6,13.3,Included
+County Durham,E06000047,North East,Final,1686,3563,35.6,48.8,13.2,Included
+Hammersmith and Fulham,E09000013,Inner London,Final,438,737,45.3,58.5,13.2,Included
+Thurrock,E06000034,East of England,Final,588,1886,36.2,49.4,13.2,Included
+Bedford,E06000055,East of England,Final,532,1711,34.3,47.4,13.1,Included
+Boston,E07000136,East Midlands,Final,266,604,30.4,43.5,13.1,Included
+Cannock Chase,E07000192,West Midlands,Final,265,739,33.8,46.9,13.1,Included
+Bolton,E08000001,North West,Final,1273,2730,36.6,49.6,13.0,Included
+Lambeth,E09000022,Inner London,Final,1155,1378,40.7,53.7,13.0,Included
+Rushmoor,E07000092,South East,Final,225,818,33.6,46.6,13.0,Included
+North Norfolk,E07000147,East of England,Final,214,619,34.0,46.9,12.9,Included
+Peterborough,E06000031,East of England,Final,877,2054,34.1,47.0,12.9,Included
+Torridge,E07000046,South West,Final,179,445,33.7,46.6,12.9,Included
+Kensington and Chelsea,E09000020,Inner London,Final,240,337,44.1,56.9,12.8,Included
+Stoke-on-Trent,E06000021,West Midlands,Final,1203,2071,31.9,44.7,12.8,Included
+Hartlepool,E06000001,North East,Final,477,675,34.9,47.6,12.7,Included
+Hounslow,E09000018,Outer London,Final,978,2452,41.5,54.2,12.7,Included
+Burnley,E07000117,North West,Final,427,759,30.3,42.9,12.6,Included
+Hyndburn,E07000120,North West,Final,307,735,32.3,44.8,12.5,Included
+Rochdale,E08000005,North West,Final,1142,1898,33.9,46.4,12.5,Included
+Bolsover,E07000033,East Midlands,Final,272,543,34.5,46.9,12.4,Included
+Lincoln,E07000138,East Midlands,Final,316,687,32.5,44.9,12.4,Included
+Salford,E08000006,North West,Final,1131,1730,36.5,48.8,12.3,Included
+Southwark,E09000028,Inner London,Final,1376,1449,44.1,56.4,12.3,Included
+Tameside,E08000008,North West,Final,1020,1850,35.5,47.8,12.3,Included
+North East Lincolnshire,E06000012,Yorkshire and The Humber,Final,574,1260,33.3,45.5,12.2,Included
+Pendle,E07000122,North West,Final,386,911,32.4,44.5,12.1,Included
+Ealing,E09000009,Outer London,Final,1248,2831,44.2,56.1,11.9,Included
+Greenwich,E09000011,Outer London,Final,1019,2089,40.4,52.3,11.9,Included
+Hackney,E09000012,Inner London,Final,1282,1119,44.4,56.3,11.9,Included
+Brent,E09000005,Outer London,Final,1229,2552,42.6,54.4,11.8,Included
+North Kesteven,E07000139,East Midlands,Final,276,1045,34.7,46.5,11.8,Included
+Sandwell,E08000028,West Midlands,Final,1818,2933,36.2,48.0,11.8,Included
+Manchester,E08000003,North West,Final,3582,3401,39.4,51.0,11.6,Included
+Birmingham,E08000025,West Midlands,Final,7530,8058,39.8,51.2,11.4,Included
+Redbridge,E09000026,Outer London,Final,980,2903,45.3,56.6,11.3,Included
+Wolverhampton,E08000031,West Midlands,Final,1660,1861,38.0,49.3,11.3,Included
+Waltham Forest,E09000031,Outer London,Final,1021,2196,39.6,50.7,11.1,Included
+Luton,E06000032,East of England,Final,979,2203,37.9,48.5,10.6,Included
+Oldham,E08000004,North West,Final,1309,2070,36.1,46.3,10.2,Included
+"Kingston upon Hull, City of",E06000010,Yorkshire and The Humber,Final,1114,2071,33.8,43.9,10.1,Included
+Barking and Dagenham,E09000002,Outer London,Final,1161,2378,42.5,51.9,9.4,Included
+Westminster,E09000033,Inner London,Final,496,582,46.4,55.5,9.1,Included
+Tower Hamlets,E09000030,Inner London,Final,1767,1343,46.3,53.4,7.1,Included
+Newham,E09000025,Inner London,Final,2193,2100,48.4,54.3,5.9,Included
+City of London,E09000001,Inner London,Final,,,,,,Suppressed or below minimum
+Isles of Scilly,E06000053,South West,Final,,,,,,Suppressed or below minimum

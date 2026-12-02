@@ -1,0 +1,24 @@
+{
+  "academic_year": "2024/25",
+  "minimum_pupils_per_cohort": 50,
+  "areas": 299,
+  "included": 297,
+  "withheld": 2,
+  "national": {
+    "area": "England",
+    "code": "E92000001",
+    "region": "",
+    "release_status": "Final",
+    "disadvantaged_n": 175950,
+    "comparison_n": 448690,
+    "disadvantaged_avg": 34.9,
+    "comparison_avg": 50.4,
+    "gap": 15.5,
+    "status": "Included"
+  },
+  "unweighted_district_median_gap": 16.5,
+  "sensitivity_min_100": {
+    "included": 292,
+    "median_gap": 16.45
+  }
+}

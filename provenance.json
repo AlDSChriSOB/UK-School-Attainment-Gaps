@@ -1,0 +1,10 @@
+{
+  "sources": [
+    {
+      "url": "https://api.education.gov.uk/statistics/v1/data-sets/18e39901-e1a0-3b70-aeae-b3fe542fcf1c/csv?dataSetVersion=2.0.1",
+      "raw_sha256": "c94ddc0c99017c77028a9196c20cc3345ff9c859ed4b2a42f945d5e3563f195e",
+      "bytes": 5915968
+    }
+  ],
+  "method": "Pinned DfE API v2.0.1; 2024/25 resident-pupil national and district aggregates, direct published disadvantage, not area IMD."
+}
